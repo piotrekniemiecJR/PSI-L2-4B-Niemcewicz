@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Moje CV</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>O mnie</h1>
+
+  <div class="section">
+    <strong>Imię i nazwisko:</strong>
+    <p id="name">Piotr Niemcewicz</p>
+  </div>
+
+  <div class="section">
+    <strong>Hobby:</strong>
+    <p id="hobby">Lekka atletyka (sprint) 🏃‍♂️</p>
+  </div>
+
+  <div class="section">
+    <strong>Ulubiony język:</strong>
+    <p id="language">Hiszpański</p>
+    <p id="reason" class="hidden">
+        Ładnie brzmi i poprostu mi się podoba ¯\_(ツ)_/¯
+    </p>
+
+    <button onclick="toggleReason()">Pokaż dlaczego</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
